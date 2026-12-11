@@ -4,6 +4,8 @@
 
 Open **index.html** directly in a current browser. No server, build, account, network connection, or runtime dependencies are needed. Source links only navigate away if clicked. The central Observatory is a visual landmark, not a hidden routing hub.
 
+**New in R0.2:** [Bael Trace Inspector](trace.html), with the pinned historical crop, a central-mark overlay, and link- and degree-matched graph comparisons.
+
 ## What the city represents
 
 - **Historical atlas:** 72 named catalogue slots keyed by entry number, with links to the historical text and the 1904 Mathers/Crowley facsimile. Names are normalized display names, not a diplomatic transcription. Three individually attributed public-domain reference crops are bundled for Bael, Vepar and Belial; the other entries link to the edition. Printed illustration numbers and catalogue ordinals are not interchangeable. Some entries have more than one historical form.
@@ -25,7 +27,7 @@ All graphs use 72 vertices. Metrics are over all unordered distinct reachable pa
 Reproduce with Node 22 or newer:
 
 ```sh
-node --test tests/first-seal.test.cjs
+node --test tests/first-seal.test.cjs tests/first-trace.test.cjs
 node --check src/city.js
 node research/measure.cjs
 ```
@@ -36,4 +38,4 @@ The test oracle is Floyd–Warshall, separate from the simulation’s breadth-fi
 
 Primary historical source: [The Book of the Goetia of Solomon the King, 1904 facsimile](https://commons.wikimedia.org/wiki/File:The_Book_of_the_Goetia_(Mathers-Crowley,_1904).djvu). [Wikisource catalogue transcription](https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon) is an entry-number/reference aid. The historical volume is not evidence of authorship by the biblical Solomon, literal entities in silicon, or a circuit advantage.
 
-Next: curate a figure-and-variant map, trace an individually pinned historic specimen, record decisions about crossings and curves, and compare that graph with matched conventional baselines. No historical seals have been vector-traced here. No FPGA, PCB, ritual instructions, deployment, production integration or physical behavior is supplied.
+R0.2 adds a bounded [historical Bael centerline study](research/BAEL-TRACE.md). The other catalogue entries are not vector-traced. No FPGA, PCB, ritual instructions, deployment, production integration or physical behavior is supplied.
