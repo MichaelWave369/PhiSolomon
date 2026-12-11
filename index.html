@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>ΦSolomon · City of 72 Seals</title><link rel="stylesheet" href="src/city.css">
+<script defer src="src/atlas.js"></script><script defer src="src/engine.js"></script><script defer src="src/city.js"></script></head>
+<body><main>
+<header class="hero"><div><p class="eyebrow">PHI369 LABS / RELATIONAL COMPUTING STUDIES</p>
+<h1>ΦSolomon<span>City of 72 Seals</span></h1><p class="intro">Ancient geometry. Modern computation. Explore nine districts, then send a signal through the city.</p></div>
+<div class="stamp"><span>◈ &nbsp; FIRST SEAL</span><br>R0.1 &nbsp;/ &nbsp;OFFLINE SIMULATION</div></header>
+<section class="layout" aria-label="City observatory">
+<div class="panel mapCard"><div class="bar"><span>01 &nbsp; CITY BLUEPRINT</span><span>72 CELLS · 9 DISTRICTS</span></div>
+<svg id="city" viewBox="0 0 760 760" role="group" aria-label="Interactive 72-cell city map"></svg>
+<div class="mapNote"><span>● &nbsp; PORTAL CELL</span><span>○ &nbsp; DISTRICT CELL</span><span>Gold rings are decorative.</span></div></div>
+<aside class="rail">
+<section class="panel inspector"><div class="bar"><span>02 &nbsp; SEAL ATLAS</span><span id="selected-number"></span></div>
+<div class="body"><label for="atlas">Select a cell</label><select id="atlas"></select>
+<h2 id="name"></h2><p id="district" class="accent"></p><p id="purpose"></p>
+<div class="sourceBox"><strong>Historical record</strong><p>Names are catalog labels. City assignments are modern, and the map is not a tracing of the seals.</p>
+<a id="record" href="https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon">Read the catalogue ↗</a>
+<a id="reference" hidden>Image provenance ↗</a><figure id="historical" hidden><img id="seal-image" width="108" height="108" alt=""><figcaption>1904 edition reference crop; not used by the simulator.</figcaption></figure></div></div></section>
+<section class="panel controls"><div class="bar"><span>03 &nbsp; SIGNAL LAB</span><span>DETERMINISTIC</span></div>
+<div class="body"><div class="controlGrid"><label for="ttl">Hop budget <output id="limit" for="ttl">16</output><input id="ttl" type="range" min="0" max="71" value="16"></label>
+<label for="isolation">Isolate a district<select id="isolation"><option value="-1">None</option></select></label></div>
+<div class="actions"><button id="send">Send pulse</button><button id="step">Step</button><button id="reset">Reset</button></div>
+<p id="status" role="status">Choose a cell to set the signal origin.</p></div></section>
+</aside></section>
+<section class="lower"><article class="panel"><div class="bar"><span>04 &nbsp; PHIGLYPH TOPOLOGY</span><span>SYNTHETIC SPECIMEN</span></div>
+<div class="body glyphWrap"><svg id="glyph" viewBox="0 0 96 96" role="img" aria-label="A synthetic test glyph with highlighted junctions"></svg>
+<div><h2>From strokes to graph</h2><p id="glyphStats"></p><p>Every crossing is a junction in this fixture. Curves, overdraw and ambiguous historical junctions are outside this first version.</p></div></div></article>
+<article class="panel comparison"><div class="bar"><span>05 &nbsp; REALITY GATE</span><span>UNWEIGHTED HOPS</span></div>
+<div class="body"><table><caption>72-node topology comparison</caption><thead><tr><th scope="col">Network</th><th scope="col">Links</th><th scope="col">Mean hops</th><th scope="col">Diameter</th></tr></thead><tbody id="metrics"></tbody></table>
+<p>Topology only, not electrical performance. Compare the city with the 81-link chord ring to hold link count constant.</p></div></article></section>
+<footer>ΦSolomon R0.1 · <a id="facsimile" href="https://commons.wikimedia.org/wiki/File:The_Book_of_the_Goetia_(Mathers-Crowley,_1904).djvu">1904 source facsimile ↗</a> · Cultural history and graph simulation. No physical circuitry or supernatural claims.</footer>
+</main></body></html>
+

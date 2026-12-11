@@ -1,0 +1,35 @@
+name: First Seal
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  deterministic-checks:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: node --test tests/first-seal.test.cjs
+      - run: node --check src/city.js
+
+  browser-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify offline browser controls at desktop and mobile widths
+        run: |
+          python3 -m venv "${RUNNER_TEMP}/first-seal-venv"
+          "${RUNNER_TEMP}/first-seal-venv/bin/python" -m pip install --disable-pip-version-check playwright==1.62.0
+          CHROMIUM="$(command -v google-chrome)" "${RUNNER_TEMP}/first-seal-venv/bin/python" tests/browser-smoke.py
