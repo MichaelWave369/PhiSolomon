@@ -19,8 +19,9 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '22'
-      - run: node --test tests/first-seal.test.cjs
+      - run: node --test tests/first-seal.test.cjs tests/first-trace.test.cjs
       - run: node --check src/city.js
+      - run: node --check src/trace.js
 
   browser-smoke:
     runs-on: ubuntu-latest

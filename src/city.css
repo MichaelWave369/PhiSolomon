@@ -11,3 +11,5 @@ label{display:block;color:var(--muted);font-size:14px}select,button{font:inherit
 
 
 #historical{margin:10px 0 0;align-items:center;gap:12px}#historical:not([hidden]){display:flex}#historical img{background:#eee4d3;object-fit:contain;border-radius:5px}#historical figcaption{color:var(--muted);font-size:12px}
+
+.jump{display:inline-block;margin-top:10px}

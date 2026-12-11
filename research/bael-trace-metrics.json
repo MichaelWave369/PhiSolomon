@@ -1,0 +1,129 @@
+{
+  "trace": {
+    "vertices": 39,
+    "edges": 52,
+    "components": 1,
+    "cycleRank": 14,
+    "diameter": 10,
+    "reachablePairs": 741,
+    "hopSum": 3542,
+    "meanHops": 4.780026990553306
+  },
+  "chord": {
+    "vertices": 39,
+    "edges": 52,
+    "components": 1,
+    "cycleRank": 14,
+    "diameter": 10,
+    "reachablePairs": 741,
+    "hopSum": 3939,
+    "meanHops": 5.315789473684211
+  },
+  "controls": [
+    {
+      "seed": 13,
+      "metrics": {
+        "vertices": 39,
+        "edges": 52,
+        "components": 1,
+        "cycleRank": 14,
+        "diameter": 9,
+        "reachablePairs": 741,
+        "hopSum": 3023,
+        "meanHops": 4.079622132253712
+      }
+    },
+    {
+      "seed": 31,
+      "metrics": {
+        "vertices": 39,
+        "edges": 52,
+        "components": 1,
+        "cycleRank": 14,
+        "diameter": 8,
+        "reachablePairs": 741,
+        "hopSum": 2707,
+        "meanHops": 3.6531713900134952
+      }
+    },
+    {
+      "seed": 47,
+      "metrics": {
+        "vertices": 39,
+        "edges": 52,
+        "components": 1,
+        "cycleRank": 14,
+        "diameter": 8,
+        "reachablePairs": 741,
+        "hopSum": 2697,
+        "meanHops": 3.639676113360324
+      }
+    },
+    {
+      "seed": 73,
+      "metrics": {
+        "vertices": 39,
+        "edges": 52,
+        "components": 1,
+        "cycleRank": 14,
+        "diameter": 9,
+        "reachablePairs": 741,
+        "hopSum": 2892,
+        "meanHops": 3.902834008097166
+      }
+    },
+    {
+      "seed": 89,
+      "metrics": {
+        "vertices": 39,
+        "edges": 52,
+        "components": 1,
+        "cycleRank": 14,
+        "diameter": 9,
+        "reachablePairs": 741,
+        "hopSum": 2822,
+        "meanHops": 3.8083670715249665
+      }
+    },
+    {
+      "seed": 113,
+      "metrics": {
+        "vertices": 39,
+        "edges": 52,
+        "components": 1,
+        "cycleRank": 14,
+        "diameter": 8,
+        "reachablePairs": 741,
+        "hopSum": 2722,
+        "meanHops": 3.673414304993252
+      }
+    },
+    {
+      "seed": 149,
+      "metrics": {
+        "vertices": 39,
+        "edges": 52,
+        "components": 1,
+        "cycleRank": 14,
+        "diameter": 8,
+        "reachablePairs": 741,
+        "hopSum": 2693,
+        "meanHops": 3.6342780026990553
+      }
+    },
+    {
+      "seed": 179,
+      "metrics": {
+        "vertices": 39,
+        "edges": 52,
+        "components": 1,
+        "cycleRank": 14,
+        "diameter": 8,
+        "reachablePairs": 741,
+        "hopSum": 2722,
+        "meanHops": 3.673414304993252
+      }
+    }
+  ],
+  "metrics": "undirected unit-hop; no electrical properties"
+}
