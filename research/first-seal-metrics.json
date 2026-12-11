@@ -1,0 +1,62 @@
+{
+  "schema": "phisolomon.first-seal.metrics.v1",
+  "atlas": {
+    "entries": 72,
+    "districts": 9,
+    "specificReferenceImages": 3,
+    "historicalTracings": 0
+  },
+  "graphModel": "simple undirected unweighted graph",
+  "graphs": {
+    "city": {
+      "vertices": 72,
+      "edges": 81,
+      "components": 1,
+      "cycleRank": 10,
+      "diameter": 12,
+      "reachablePairs": 2556,
+      "hopSum": 15552,
+      "meanHops": 6.084507042253521
+    },
+    "ring": {
+      "vertices": 72,
+      "edges": 72,
+      "components": 1,
+      "cycleRank": 1,
+      "diameter": 36,
+      "reachablePairs": 2556,
+      "hopSum": 46656,
+      "meanHops": 18.253521126760564
+    },
+    "chord": {
+      "vertices": 72,
+      "edges": 81,
+      "components": 1,
+      "cycleRank": 10,
+      "diameter": 10,
+      "reachablePairs": 2556,
+      "hopSum": 14949,
+      "meanHops": 5.848591549295775
+    },
+    "grid": {
+      "vertices": 72,
+      "edges": 127,
+      "components": 1,
+      "cycleRank": 56,
+      "diameter": 15,
+      "reachablePairs": 2556,
+      "hopSum": 14484,
+      "meanHops": 5.666666666666667
+    }
+  },
+  "syntheticGlyph": {
+    "vertices": 13,
+    "edges": 16,
+    "components": 1,
+    "cycleRank": 4,
+    "diameter": 4,
+    "reachablePairs": 78,
+    "hopSum": 192,
+    "meanHops": 2.4615384615384617
+  }
+}
